@@ -1,0 +1,8 @@
+name: PvP
+version: 1.0.0
+main: me.pvp.PvPPlugin
+api-version: '1.21'
+commands:
+  pvp:
+    description: Turn your PvP on or off
+    usage: /pvp [on|off]

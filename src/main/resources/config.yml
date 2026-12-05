@@ -1,0 +1,4 @@
+# Seconds after a hit during which /pvp is blocked
+combat-seconds: 30
+# Whether players start with PvP on
+default-pvp: true
